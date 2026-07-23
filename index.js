@@ -1,5 +1,5 @@
 let nomeHeroi = "Eu";
-console.log(`Olá, ${nomeHeroi}! Bem vindo!`);
+console.log('Olá, ' + nomeHeroi + '! Bem vindo!');
 
 let XP = 5000
 let nivel = ""
